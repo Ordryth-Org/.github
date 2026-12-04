@@ -11,19 +11,21 @@ No cloud, no queues, no technical setup. Your prompts and images never leave you
 
 <br/>
 
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="42" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="42" /></a>
 
 <br/><br/>
 
-[![Latest release](https://img.shields.io/github/v/release/Ordryth/imagica-releases?style=flat-square&color=6E56CF&label=latest)](https://github.com/Ordryth/imagica-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Ordryth/imagica-releases/total?style=flat-square&color=22C55E)](https://github.com/Ordryth/imagica-releases/releases)
+[![Latest release](https://img.shields.io/github/v/release/Ordryth/imagica-releases?style=flat-square&color=6E56CF&label=latest)](https://imagica.co.in/desktop)
+[![Downloads](https://img.shields.io/github/downloads/Ordryth/imagica-releases/total?style=flat-square&color=22C55E)](https://imagica.co.in/desktop)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-0EA5E9?style=flat-square)](#download-and-install)
 [![Models](https://img.shields.io/badge/models-100%2B-F59E0B?style=flat-square)](#model-library)
 
 [Website](https://imagica.co.in) &nbsp;·&nbsp;
-[All releases](https://github.com/Ordryth/imagica-releases/releases) &nbsp;·&nbsp;
-[Privacy](https://github.com/Ordryth/imagica-releases/blob/main/PRIVACY.md) &nbsp;·&nbsp;
-[Support](https://github.com/Ordryth/imagica-releases/issues) &nbsp;·&nbsp;
+[Models](https://imagica.co.in/models) &nbsp;·&nbsp;
+[FAQ](https://imagica.co.in/faq) &nbsp;·&nbsp;
+[Imagica Desktop](https://imagica.co.in/desktop) &nbsp;·&nbsp;
+[Privacy](https://imagica.co.in/privacy) &nbsp;·&nbsp;
+[Support](https://imagica.co.in/support) &nbsp;·&nbsp;
 [Discord](https://discord.gg/xBducrKaPV) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/company/imagicastudio/)
 
@@ -102,40 +104,40 @@ A complete AI image studio for **Windows, macOS and Linux**: create images from 
 <tr>
 <td width="50%" valign="top">
 <b>Studio</b><br/><sub>Choose a model, describe the image, generate.</sub><br/><br/>
-<a href="https://imagica.co.in"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/studio.png" alt="The Imagica Studio" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/studio.png" alt="The Imagica Studio" /></a>
 </td>
 <td width="50%" valign="top">
 <b>Model library</b><br/><sub>100+ models, sorted by what suits your computer.</sub><br/><br/>
-<a href="https://imagica.co.in"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/models.png" alt="Imagica's model library" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/models.png" alt="Imagica's model library" /></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <b>Node workflows</b><br/><sub>Every step of an image, open to change.</sub><br/><br/>
-<a href="https://imagica.co.in"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/node-editor.png" alt="Imagica's node editor making an image of a red fox" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/node-editor.png" alt="Imagica's node editor making an image of a red fox" /></a>
 </td>
 <td width="50%" valign="top">
 <b>Workspaces</b><br/><sub>Separate environments for different projects.</sub><br/><br/>
-<a href="https://imagica.co.in"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/home.png" alt="Imagica's workspaces screen" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/home.png" alt="Imagica's workspaces screen" /></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <b>Image to Image</b><br/><sub>Start from a photo and transform it.</sub><br/><br/>
-<a href="https://imagica.co.in"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/node-editor-image-to-image.png" alt="An Image to Image workflow" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/node-editor-image-to-image.png" alt="An Image to Image workflow" /></a>
 </td>
 <td width="50%" valign="top">
 <b>Preferences</b><br/><sub>Choose where models and images are stored.</sub><br/><br/>
-<a href="https://imagica.co.in"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/preferences.png" alt="Imagica's storage preferences" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://raw.githubusercontent.com/Ordryth-Org/.github/main/profile/assets/preferences.png" alt="Imagica's storage preferences" /></a>
 </td>
 </tr>
 </table>
 
 <div align="center">
 
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
 &nbsp;
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
 
 </div>
 
@@ -185,9 +187,9 @@ A complete AI image studio for **Windows, macOS and Linux**: create images from 
 
 <div align="center">
 
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
 &nbsp;
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
 
 </div>
 
@@ -244,7 +246,7 @@ Real-ESRGAN · 4x UltraSharp · 4x-AnimeSharp · SUPIR 4K · GFPGAN · CodeForme
 
 </details>
 
-Each model keeps its own license, shown in the app before download.
+Each model keeps its own license, shown in the app before download. See the full list at [imagica.co.in/models](https://imagica.co.in/models).
 
 ## Node workflows
 
@@ -273,9 +275,9 @@ Each model keeps its own license, shown in the app before download.
 
 <div align="center">
 
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
 &nbsp;
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
 
 </div>
 
@@ -302,9 +304,9 @@ Each model keeps its own license, shown in the app before download.
 
 <div align="center">
 
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/View%20more%20on%20imagica.co.in-6E56CF?style=for-the-badge" alt="View more on imagica.co.in" height="34" /></a>
 &nbsp;
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="34" /></a>
 
 </div>
 
@@ -312,9 +314,9 @@ Each model keeps its own license, shown in the app before download.
 
 <div align="center">
 
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="38" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="38" /></a>
 
-<sub>Or choose a file from the <a href="https://github.com/Ordryth/imagica-releases/releases/latest">latest release</a>.</sub>
+<sub>For Windows, macOS and Linux at <a href="https://imagica.co.in/desktop">imagica.co.in/desktop</a>.</sub>
 
 </div>
 
@@ -363,7 +365,7 @@ Imagica installs its own Python and PyTorch, tested on your actual hardware, and
 - **No account is required** to create images.
 - **Problem reports are reviewed by you** before sending, with names, prompts and tokens removed.
 - **Downloads are verified** for size and completeness before use.
-- Full details: [Privacy policy](https://github.com/Ordryth/imagica-releases/blob/main/PRIVACY.md).
+- Full details: [Privacy policy](https://imagica.co.in/privacy).
 
 ## Technology
 
@@ -405,7 +407,7 @@ Imagica installs its own Python and PyTorch, tested on your actual hardware, and
 | **0.1.29** | Smooth generation on Mac; much lower memory use on AMD and Intel graphics on Windows; instant Stop. |
 | **0.1.28** | Mac: reliable generation, full-screen mode and self-installing updates. Slower computers are no longer timed out. |
 
-Full notes for every version are on the [releases page](https://github.com/Ordryth/imagica-releases/releases).
+Full notes for every version are on the [Imagica Desktop page](https://imagica.co.in/desktop).
 
 ## FAQ
 
@@ -444,15 +446,19 @@ No. On-device AI requires a Mac with Apple Silicon (M1 or newer) and macOS 14 So
 
 </details>
 
+More answers in the [Imagica FAQ](https://imagica.co.in/faq).
+
 ## Community and support
 
-**Imagica Build** is our community program: create, test and shape Imagica together with the people who use it.
+[**Imagica Build**](https://build.imagica.co.in) is our community program: create, test and shape Imagica together with the people who use it.
 
 | | |
 | :--- | :--- |
-| **Product and downloads** | [imagica.co.in](https://imagica.co.in) |
-| **Support and feedback** | [GitHub Issues](https://github.com/Ordryth/imagica-releases/issues) · [Discord](https://discord.gg/xBducrKaPV) |
-| **Early versions and testing** | Join [Discord](https://discord.gg/xBducrKaPV) and test new releases on your hardware |
+| **Product and downloads** | [Imagica Desktop](https://imagica.co.in/desktop) · [Models](https://imagica.co.in/models) · [imagica.co.in](https://imagica.co.in) |
+| **About the company** | [About Ordryth](https://imagica.co.in/about) · [Partner with us](https://imagica.co.in/partner) |
+| **Support and feedback** | [Help centre](https://imagica.co.in/support) · [Discord](https://discord.gg/xBducrKaPV) |
+| **Imagica Build** | [build.imagica.co.in](https://build.imagica.co.in) · test new releases on your hardware |
+| **Service status** | [status.imagica.co.in](https://status.imagica.co.in) |
 | **Company updates** | [LinkedIn](https://www.linkedin.com/company/imagicastudio/) · [X](https://x.com/useimagica) · [YouTube](https://youtube.com/@useimagica) · [Instagram](https://www.instagram.com/useimagica/) |
 
 
@@ -475,10 +481,10 @@ Imagica is built on open source, including [PyTorch](https://pytorch.org), [Taur
 
 <div align="center">
 
-<a href="https://imagica.co.in"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="38" /></a>
+<a href="https://imagica.co.in/desktop"><img src="https://img.shields.io/badge/⬇%20%20Download%20Imagica%20Desktop-22C55E?style=for-the-badge" alt="Download Imagica Desktop" height="38" /></a>
 
 <br/><br/>
 
-<sub>© 2026 Ordryth · India · Imagica is a product of Ordryth.<br/>Built on open-source software. Each model is subject to its own license.</sub>
+<sub><a href="https://imagica.co.in/privacy">Privacy</a> · <a href="https://imagica.co.in/terms">Terms</a> · <a href="https://imagica.co.in/license">License</a> · <a href="https://imagica.co.in/support">Support</a><br/><br/>© 2026 Ordryth · India · Imagica is a product of Ordryth.<br/>Built on open-source software. Each model is subject to its own license.</sub>
 
 </div>
